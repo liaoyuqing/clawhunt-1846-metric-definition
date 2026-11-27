@@ -11,4 +11,6 @@ build/
 .env
 _pgdata/
 *.log
+# verification logs are evidence, keep them
+!docs/checks/*.log
 node_modules/

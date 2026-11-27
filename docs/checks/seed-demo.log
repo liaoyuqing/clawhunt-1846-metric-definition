@@ -1,0 +1,9 @@
+panel: network_overview
+data_as_of: 2026-11-24
+metric: network.active_companies version= 1 value= 2.0 unit= 个
+metric: network.new_members version= 1 value= 135.0 unit= 个
+metric: liquidity.deal_volume version= 1 value= 145.0 unit= 分
+metric: retention.renewal_rate version= 1 value= 15.5 unit= %
+metric: org.efficiency_index version= 1 value= 16.5 unit= 分
+series_points: 25
+cache_keys: 5

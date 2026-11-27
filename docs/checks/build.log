@@ -1,0 +1,82 @@
+﻿running egg_info
+writing clawhunt_1846_metric_definition.egg-info\PKG-INFO
+writing dependency_links to clawhunt_1846_metric_definition.egg-info\dependency_links.txt
+writing requirements to clawhunt_1846_metric_definition.egg-info\requires.txt
+writing top-level names to clawhunt_1846_metric_definition.egg-info\top_level.txt
+reading manifest file 'clawhunt_1846_metric_definition.egg-info\SOURCES.txt'
+writing manifest file 'clawhunt_1846_metric_definition.egg-info\SOURCES.txt'
+running bdist_wheel
+running build
+running build_py
+running egg_info
+writing clawhunt_1846_metric_definition.egg-info\PKG-INFO
+writing dependency_links to clawhunt_1846_metric_definition.egg-info\dependency_links.txt
+writing requirements to clawhunt_1846_metric_definition.egg-info\requires.txt
+writing top-level names to clawhunt_1846_metric_definition.egg-info\top_level.txt
+reading manifest file 'clawhunt_1846_metric_definition.egg-info\SOURCES.txt'
+writing manifest file 'clawhunt_1846_metric_definition.egg-info\SOURCES.txt'
+installing to build\bdist.win-amd64\wheel
+running install
+running install_lib
+creating build\bdist.win-amd64\wheel
+creating build\bdist.win-amd64\wheel\app
+creating build\bdist.win-amd64\wheel\app\api
+copying build\lib\app\api\dash_metrics.py -> build\bdist.win-amd64\wheel\.\app\api
+copying build\lib\app\api\dash_panel.py -> build\bdist.win-amd64\wheel\.\app\api
+copying build\lib\app\api\__init__.py -> build\bdist.win-amd64\wheel\.\app\api
+copying build\lib\app\config.py -> build\bdist.win-amd64\wheel\.\app
+copying build\lib\app\db.py -> build\bdist.win-amd64\wheel\.\app
+creating build\bdist.win-amd64\wheel\app\deps
+copying build\lib\app\deps\dash_scope.py -> build\bdist.win-amd64\wheel\.\app\deps
+copying build\lib\app\deps\identity.py -> build\bdist.win-amd64\wheel\.\app\deps
+copying build\lib\app\deps\__init__.py -> build\bdist.win-amd64\wheel\.\app\deps
+copying build\lib\app\main.py -> build\bdist.win-amd64\wheel\.\app
+creating build\bdist.win-amd64\wheel\app\models
+copying build\lib\app\models\base.py -> build\bdist.win-amd64\wheel\.\app\models
+copying build\lib\app\models\metric.py -> build\bdist.win-amd64\wheel\.\app\models
+copying build\lib\app\models\__init__.py -> build\bdist.win-amd64\wheel\.\app\models
+creating build\bdist.win-amd64\wheel\app\schemas
+copying build\lib\app\schemas\metric.py -> build\bdist.win-amd64\wheel\.\app\schemas
+copying build\lib\app\schemas\__init__.py -> build\bdist.win-amd64\wheel\.\app\schemas
+creating build\bdist.win-amd64\wheel\app\services
+copying build\lib\app\services\audit.py -> build\bdist.win-amd64\wheel\.\app\services
+copying build\lib\app\services\cache.py -> build\bdist.win-amd64\wheel\.\app\services
+copying build\lib\app\services\calc_registry.py -> build\bdist.win-amd64\wheel\.\app\services
+copying build\lib\app\services\dash_envelope.py -> build\bdist.win-amd64\wheel\.\app\services
+copying build\lib\app\services\errors.py -> build\bdist.win-amd64\wheel\.\app\services
+copying build\lib\app\services\metric_registry.py -> build\bdist.win-amd64\wheel\.\app\services
+copying build\lib\app\services\__init__.py -> build\bdist.win-amd64\wheel\.\app\services
+copying build\lib\app\__init__.py -> build\bdist.win-amd64\wheel\.\app
+running install_egg_info
+Copying clawhunt_1846_metric_definition.egg-info to build\bdist.win-amd64\wheel\.\clawhunt_1846_metric_definition-1.0.0-py3.11.egg-info
+running install_scripts
+creating build\bdist.win-amd64\wheel\clawhunt_1846_metric_definition-1.0.0.dist-info\WHEEL
+creating 'E:\\AI接单\\Clawhunt\\delivery\\work\\1846\\clean\\dist\\.tmp-y190rpts\\clawhunt_1846_metric_definition-1.0.0-py3-none-any.whl' and adding 'build\\bdist.win-amd64\\wheel' to it
+adding 'app/__init__.py'
+adding 'app/config.py'
+adding 'app/db.py'
+adding 'app/main.py'
+adding 'app/api/__init__.py'
+adding 'app/api/dash_metrics.py'
+adding 'app/api/dash_panel.py'
+adding 'app/deps/__init__.py'
+adding 'app/deps/dash_scope.py'
+adding 'app/deps/identity.py'
+adding 'app/models/__init__.py'
+adding 'app/models/base.py'
+adding 'app/models/metric.py'
+adding 'app/schemas/__init__.py'
+adding 'app/schemas/metric.py'
+adding 'app/services/__init__.py'
+adding 'app/services/audit.py'
+adding 'app/services/cache.py'
+adding 'app/services/calc_registry.py'
+adding 'app/services/dash_envelope.py'
+adding 'app/services/errors.py'
+adding 'app/services/metric_registry.py'
+adding 'clawhunt_1846_metric_definition-1.0.0.dist-info/METADATA'
+adding 'clawhunt_1846_metric_definition-1.0.0.dist-info/WHEEL'
+adding 'clawhunt_1846_metric_definition-1.0.0.dist-info/top_level.txt'
+adding 'clawhunt_1846_metric_definition-1.0.0.dist-info/RECORD'
+removing build\bdist.win-amd64\wheel
+Successfully built clawhunt_1846_metric_definition-1.0.0-py3-none-any.whl
