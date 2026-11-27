@@ -1,0 +1,101 @@
+{
+  "status": 200,
+  "body": {
+    "item": {
+      "id": "43d690b6-1e68-47c5-bfb4-94f70bdb09bb",
+      "org_id": "11111111-1111-1111-1111-111111111111",
+      "site_id": null,
+      "code": "liquidity.deal_volume",
+      "name": "资源对接成交额",
+      "layer": "流动性",
+      "definition": "统计期内经平台撮合达成的资源对接成交金额（分），排除测试账号与软删除数据。",
+      "numerator": "撮合成交金额",
+      "denominator": "",
+      "filters": {
+        "exclude_deleted": true,
+        "exclude_test_accounts": true
+      },
+      "grain": "month",
+      "dimensions": [
+        "site",
+        "industry"
+      ],
+      "unit": "分",
+      "calc_ref": "sum_scan",
+      "owner_role": "data_analyst",
+      "version": 2,
+      "status": "active",
+      "effective_from": null,
+      "change_note": "补充排除测试账号与软删除数据的说明",
+      "created_at": "2026-11-27T11:20:55.071780+08:00",
+      "created_by": "20000000-0000-0000-0000-000000000005",
+      "updated_at": "2026-11-27T11:20:55.171913+08:00",
+      "deleted_at": null
+    },
+    "active_version": 2,
+    "versions": [
+      {
+        "id": "43d690b6-1e68-47c5-bfb4-94f70bdb09bb",
+        "org_id": "11111111-1111-1111-1111-111111111111",
+        "site_id": null,
+        "code": "liquidity.deal_volume",
+        "name": "资源对接成交额",
+        "layer": "流动性",
+        "definition": "统计期内经平台撮合达成的资源对接成交金额（分），排除测试账号与软删除数据。",
+        "numerator": "撮合成交金额",
+        "denominator": "",
+        "filters": {
+          "exclude_deleted": true,
+          "exclude_test_accounts": true
+        },
+        "grain": "month",
+        "dimensions": [
+          "site",
+          "industry"
+        ],
+        "unit": "分",
+        "calc_ref": "sum_scan",
+        "owner_role": "data_analyst",
+        "version": 2,
+        "status": "active",
+        "effective_from": null,
+        "change_note": "补充排除测试账号与软删除数据的说明",
+        "created_at": "2026-11-27T11:20:55.071780+08:00",
+        "created_by": "20000000-0000-0000-0000-000000000005",
+        "updated_at": "2026-11-27T11:20:55.171913+08:00",
+        "deleted_at": null
+      },
+      {
+        "id": "c1f76f17-4852-474d-97ed-c86646370ebc",
+        "org_id": "11111111-1111-1111-1111-111111111111",
+        "site_id": null,
+        "code": "liquidity.deal_volume",
+        "name": "资源对接成交额",
+        "layer": "流动性",
+        "definition": "统计期内经平台撮合达成的资源对接成交金额，单位为分。",
+        "numerator": "撮合成交金额",
+        "denominator": "",
+        "filters": {
+          "exclude_deleted": true,
+          "exclude_test_accounts": true
+        },
+        "grain": "month",
+        "dimensions": [
+          "site",
+          "industry"
+        ],
+        "unit": "分",
+        "calc_ref": "sum_scan",
+        "owner_role": "data_analyst",
+        "version": 1,
+        "status": "retired",
+        "effective_from": null,
+        "change_note": "v1 首版口径",
+        "created_at": "2026-11-27T11:20:47.055094+08:00",
+        "created_by": "20000000-0000-0000-0000-000000000005",
+        "updated_at": "2026-11-27T11:20:55.171913+08:00",
+        "deleted_at": null
+      }
+    ]
+  }
+}

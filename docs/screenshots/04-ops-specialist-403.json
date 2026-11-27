@@ -1,0 +1,18 @@
+{
+  "status": 403,
+  "body": {
+    "detail": {
+      "code": "DASH_SCOPE_FORBIDDEN",
+      "message": "this role has no dashboard data scope",
+      "context": {
+        "role": "ops_specialist",
+        "allowed_roles": [
+          "group_exec",
+          "platform_admin",
+          "site_manager",
+          "ops_supervisor"
+        ]
+      }
+    }
+  }
+}
